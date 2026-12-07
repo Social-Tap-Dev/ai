@@ -1,5 +1,15 @@
 # ai
 
+## 7.1.2
+
+### Patch Changes
+
+- 4c55494: chore: remove unnecessary type assertions
+- Updated dependencies [d6fd347]
+- Updated dependencies [4c55494]
+  - @ai-sdk/gateway@4.0.164
+  - @ai-sdk/provider-utils@5.0.89
+
 ## 7.1.1
 
 ### Patch Changes

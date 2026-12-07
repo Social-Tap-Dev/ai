@@ -1,5 +1,16 @@
 # @ai-sdk/react
 
+## 4.0.197
+
+### Patch Changes
+
+- 4c55494: chore: remove unnecessary type assertions
+- Updated dependencies [8f38181]
+- Updated dependencies [4c55494]
+  - @ai-sdk/mcp@2.0.111
+  - @ai-sdk/provider-utils@5.0.89
+  - ai@7.1.2
+
 ## 4.0.196
 
 ### Patch Changes

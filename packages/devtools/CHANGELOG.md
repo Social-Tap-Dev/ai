@@ -1,5 +1,13 @@
 # @ai-sdk/devtools
 
+## 1.0.96
+
+### Patch Changes
+
+- 4c55494: chore: remove unnecessary type assertions
+- Updated dependencies [4c55494]
+  - ai@7.1.2
+
 ## 1.0.95
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @ai-sdk/svelte
 
+## 5.0.192
+
+### Patch Changes
+
+- 4c55494: chore: remove unnecessary type assertions
+- Updated dependencies [4c55494]
+  - @ai-sdk/provider-utils@5.0.89
+  - ai@7.1.2
+
 ## 5.0.191
 
 ### Patch Changes
